@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>現在開始，永遠不嫌晚｜正修科技大學 進修部 四技・二專招生</title>
+<meta name="description" content="正修科技大學進修部四技、二專招生。先解決『想讀但不敢讀』，再幫你找到適合的科系。週間班、假日班、夜間班，工作家庭一起兼顧。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16203b;
+    --ink-soft:#46506b;
+    --paper:#f3f5fb;
+    --cloud:#ffffff;
+    --line:#e2e7f2;
+    --navy:#152552;
+    --coral:#ff6a45;
+    --amber:#ffaa33;
+    --teal:#10b6a3;
+    --teal-deep:#0c8d7e;
+    --go:#10b6a3;
+    --shadow:0 12px 40px -18px rgba(21,37,82,.45);
+    --shadow-sm:0 6px 20px -12px rgba(21,37,82,.4);
+    --r:18px;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{line-height:1.3;letter-spacing:-.01em}
+  .en{font-family:"Sora",sans-serif}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  a{color:inherit;text-decoration:none}
+  section{padding:72px 0}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.82rem;
+    letter-spacing:.12em;color:var(--teal-deep);text-transform:uppercase;
+    background:rgba(16,182,163,.1);padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  .sec-title{font-size:clamp(1.7rem,4.5vw,2.6rem);font-weight:900}
+  .sec-sub{color:var(--ink-soft);font-size:1.05rem;margin-top:14px;max-width:640px}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;background:rgba(243,245,251,.86);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.05rem}
+  .brand .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--coral),var(--amber));
+    display:grid;place-items:center;color:#fff;font-family:"Sora";font-weight:800;font-size:.95rem;box-shadow:var(--shadow-sm)}
+  .brand small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{font-weight:500;font-size:.94rem;color:var(--ink-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta{background:var(--navy);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:.9rem}
+  .nav-cta:hover{background:#0e1c40}
+  .burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
+  @media(max-width:860px){
+    .nav-links{position:fixed;inset:64px 0 auto 0;flex-direction:column;background:var(--cloud);
+      gap:0;padding:8px 0;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      transform:translateY(-130%);transition:transform .28s ease;align-items:stretch}
+    .nav-links.open{transform:translateY(0)}
+    .nav-links a{padding:13px 24px;font-size:1rem}
+    .nav-links .nav-cta{margin:8px 24px;text-align:center}
+    .burger{display:block}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;overflow:hidden;padding:64px 0 84px;
+    background:radial-gradient(120% 90% at 85% -10%,rgba(255,170,51,.22),transparent 55%),
+               radial-gradient(90% 80% at 5% 110%,rgba(16,182,163,.16),transparent 50%);}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(2.3rem,6.5vw,4rem);font-weight:900;letter-spacing:-.02em}
+  .hero h1 .hl{background:linear-gradient(120deg,var(--coral),var(--amber));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:1.18rem;color:var(--ink-soft);margin:22px 0 12px;max-width:520px}
+  .hero .ages{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 30px}
+  .age-chip{background:var(--cloud);border:1px solid var(--line);border-radius:999px;
+    padding:7px 15px;font-weight:700;font-size:.9rem;box-shadow:var(--shadow-sm)}
+  .age-chip b{color:var(--coral)}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:999px;
+    padding:14px 24px;font-size:1rem;cursor:pointer;border:0;transition:transform .15s,box-shadow .2s}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:linear-gradient(120deg,var(--coral),var(--amber));color:#fff;box-shadow:0 12px 28px -12px rgba(255,106,69,.7)}
+  .btn-primary:hover{box-shadow:0 16px 34px -12px rgba(255,106,69,.85)}
+  .btn-ghost{background:var(--cloud);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .btn-ghost:hover{border-color:var(--teal)}
+  /* hero card */
+  .hero-card{background:var(--cloud);border-radius:24px;padding:26px;box-shadow:var(--shadow);
+    border:1px solid var(--line)}
+  .hero-card h3{font-size:1.15rem;margin-bottom:4px}
+  .hero-card .muted{color:var(--ink-soft);font-size:.9rem;margin-bottom:16px}
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+  .stat{background:var(--paper);border-radius:14px;padding:14px 8px}
+  .stat .n{font-family:"Sora";font-weight:800;font-size:1.5rem;color:var(--navy);line-height:1}
+  .stat .l{font-size:.74rem;color:var(--ink-soft);margin-top:6px}
+  .hero-note{margin-top:16px;font-size:.78rem;color:var(--ink-soft);background:var(--paper);
+    border-radius:10px;padding:10px 12px;border-left:3px solid var(--amber)}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero{padding:44px 0 60px}}
+
+  /* ---------- PERSONAS ---------- */
+  .persona-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .persona{background:var(--cloud);border:1px solid var(--line);border-radius:var(--r);padding:22px;
+    cursor:pointer;text-align:left;transition:transform .18s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
+  .persona:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+  .persona .ico{font-size:1.7rem;margin-bottom:10px;display:block}
+  .persona h3{font-size:1.12rem}
+  .persona p{color:var(--ink-soft);font-size:.92rem;margin-top:6px}
+  .persona .go{margin-top:14px;font-weight:700;font-size:.88rem;color:var(--teal-deep);display:inline-flex;gap:5px;align-items:center}
+  .persona.active{border-color:var(--teal);box-shadow:var(--shadow)}
+  .persona::after{content:"";position:absolute;left:0;top:0;height:4px;width:100%;
+    background:linear-gradient(90deg,var(--coral),var(--amber));transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  .persona.active::after,.persona:hover::after{transform:scaleX(1)}
+  .persona-detail{margin-top:22px;background:var(--cloud);border:1px solid var(--line);border-radius:var(--r);
+    padding:0 24px;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;box-shadow:var(--shadow-sm)}
+  .persona-detail.show{max-height:600px;padding:24px}
+  .persona-detail h4{font-size:1.2rem;display:flex;align-items:center;gap:8px}
+  .persona-detail .path{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0;font-weight:700}
+  .persona-detail .path span{background:var(--paper);border-radius:10px;padding:7px 12px;font-size:.9rem}
+  .persona-detail .path em{color:var(--coral);font-style:normal}
+  .persona-detail ul{margin:10px 0 4px;padding-left:0;list-style:none}
+  .persona-detail li{padding:6px 0 6px 26px;position:relative;color:var(--ink-soft)}
+  .persona-detail li::before{content:"✓";position:absolute;left:0;color:var(--teal-deep);font-weight:900}
+  .persona-detail .rec{margin-top:14px;font-size:.92rem}
+  .persona-detail .rec b{color:var(--navy)}
+  @media(max-width:860px){.persona-grid{grid-template-columns:1fr}}
+
+  /* ---------- QUIZ ---------- */
+  .quiz-wrap{background:linear-gradient(135deg,var(--navy),#0b1733);color:#fff;border-radius:26px;
+    padding:40px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .quiz-wrap::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,170,51,.35),transparent 70%)}
+  .quiz-wrap .eyebrow{background:rgba(255,255,255,.12);color:#ffd9a6}
+  .quiz-wrap h2{color:#fff;font-size:clamp(1.5rem,4vw,2.1rem);font-weight:900;position:relative}
+  .quiz-q{position:relative;margin-top:8px}
+  .quiz-step{display:none}.quiz-step.active{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .quiz-prog{font-size:.82rem;color:#9fb0d8;margin:18px 0 6px;font-weight:700;letter-spacing:.05em}
+  .quiz-q h3{font-size:1.3rem;margin-bottom:18px}
+  .opt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .opt{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;
+    padding:16px;cursor:pointer;font-weight:700;text-align:left;color:#fff;transition:background .2s,border-color .2s;font-size:1rem}
+  .opt:hover{background:rgba(255,255,255,.16);border-color:var(--amber)}
+  .quiz-result{display:none;position:relative}
+  .quiz-result.show{display:block;animation:fade .35s}
+  .quiz-result .rcard{background:#fff;color:var(--ink);border-radius:16px;padding:26px;margin-top:10px}
+  .quiz-result .rcard .tag{color:var(--teal-deep);font-weight:900;font-size:.85rem;letter-spacing:.08em}
+  .quiz-result .rcard h3{font-size:1.5rem;margin:6px 0 10px}
+  .quiz-result .rcard .deps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  .quiz-result .rcard .deps span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.88rem}
+  .quiz-restart{background:none;border:0;color:#9fb0d8;text-decoration:underline;cursor:pointer;margin-top:16px;font-size:.9rem}
+  @media(max-width:560px){.opt-grid{grid-template-columns:1fr}.quiz-wrap{padding:28px 22px}}
+
+  /* ---------- DEPARTMENTS ---------- */
+  .dep-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .dep{background:var(--cloud);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:box-shadow .2s}
+  .dep:hover{box-shadow:var(--shadow)}
+  .dep-head{padding:22px;cursor:pointer;display:flex;align-items:flex-start;gap:14px}
+  .dep-head .gico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.4rem;flex:none;color:#fff}
+  .dep-head h3{font-size:1.1rem}
+  .dep-head p{color:var(--ink-soft);font-size:.86rem;margin-top:3px}
+  .dep-head .chev{margin-left:auto;color:var(--ink-soft);transition:transform .25s;font-size:1.1rem}
+  .dep.open .chev{transform:rotate(180deg)}
+  .dep-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .dep.open .dep-body{max-height:420px}
+  .dep-body ul{list-style:none;padding:0 22px 22px}
+  .dep-body li{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-weight:500;font-size:.95rem}
+  .tag{font-size:.7rem;font-weight:800;border-radius:6px;padding:2px 7px;letter-spacing:.03em}
+  .tag.t4{background:rgba(255,106,69,.14);color:#d8431f}
+  .tag.t2{background:rgba(16,182,163,.16);color:var(--teal-deep)}
+  .tag.tw{background:#eef0f6;color:var(--ink-soft)}
+  @media(max-width:860px){.dep-groups{grid-template-columns:1fr}}
+
+  /* ---------- FEAR / 想讀但不敢讀 ---------- */
+  #fear{background:linear-gradient(180deg,#fff7f1,var(--paper))}
+  .fear-head{text-align:center;max-width:640px;margin:0 auto}
+  .fear-head .sec-sub{margin:14px auto 0}
+  .fear-check{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:32px auto 0;max-width:860px}
+  .fcheck{background:var(--cloud);border:2px solid var(--line);border-radius:14px;padding:16px 12px;
+    cursor:pointer;text-align:center;font-weight:700;transition:border-color .2s,background .2s;user-select:none}
+  .fcheck .fi{font-size:1.5rem;display:block;margin-bottom:6px}
+  .fcheck.on{border-color:var(--coral);background:#fff3ee}
+  .fcheck.on::after{content:"已選 ✓";display:block;font-size:.72rem;color:var(--coral);margin-top:4px}
+  .fear-out{max-width:860px;margin:26px auto 0;display:grid;gap:14px}
+  .ans{background:var(--cloud);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;
+    padding:20px 22px;box-shadow:var(--shadow-sm);animation:fade .3s}
+  .ans h4{font-size:1.08rem;color:var(--navy);display:flex;align-items:center;gap:8px}
+  .ans p{color:var(--ink-soft);margin-top:8px;font-size:.96rem}
+  .ans .pill{display:inline-block;background:rgba(16,182,163,.12);color:var(--teal-deep);font-weight:700;
+    border-radius:999px;padding:4px 12px;font-size:.82rem;margin:8px 6px 0 0}
+  .fear-empty{max-width:860px;margin:26px auto 0;text-align:center;color:var(--ink-soft);
+    background:var(--cloud);border:1px dashed var(--line);border-radius:14px;padding:24px}
+  @media(max-width:680px){.fear-check{grid-template-columns:repeat(2,1fr)}}
+
+  /* ---------- ROI ---------- */
+  .roi-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:28px;align-items:stretch;margin-top:36px}
+  .roi-form,.roi-out{background:var(--cloud);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm)}
+  .roi-out{background:linear-gradient(135deg,var(--navy),#10204a);color:#fff;border:0}
+  .field{margin-bottom:20px}
+  .field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem}
+  .field .row{display:flex;align-items:center;gap:12px}
+  .field input[type=range]{flex:1;accent-color:var(--coral)}
+  .field .val{font-family:"Sora";font-weight:800;color:var(--navy);min-width:92px;text-align:right;font-size:1.05rem}
+  .roi-out .big{font-family:"Sora";font-weight:800;font-size:2.6rem;line-height:1;color:var(--amber)}
+  .roi-out .big.small{font-size:1.9rem}
+  .roi-out .lab{color:#9fb0d8;font-size:.9rem;margin-top:6px}
+  .roi-out hr{border:0;border-top:1px solid rgba(255,255,255,.14);margin:22px 0}
+  .roi-out .line{display:flex;justify-content:space-between;padding:7px 0;font-size:.96rem}
+  .roi-out .line span:last-child{font-family:"Sora";font-weight:800}
+  .disclaimer{font-size:.76rem;color:var(--ink-soft);margin-top:18px;background:var(--cloud);
+    border-radius:10px;padding:12px 14px;border-left:3px solid var(--amber)}
+  @media(max-width:860px){.roi-grid{grid-template-columns:1fr}}
+
+  /* ---------- STORIES ---------- */
+  .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .story{background:var(--cloud);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow-sm)}
+  .story .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .story .av{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1.1rem;flex:none}
+  .story .who b{font-size:1.02rem}
+  .story .who small{color:var(--ink-soft);display:block;font-size:.82rem}
+  .story .quote{font-size:1.02rem;color:var(--ink);line-height:1.85}
+  .story .badge{display:inline-block;margin-top:14px;font-size:.78rem;font-weight:800;color:var(--teal-deep);
+    background:rgba(16,182,163,.12);border-radius:999px;padding:4px 12px}
+  @media(max-width:860px){.story-grid{grid-template-columns:1fr}}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:820px;margin:36px auto 0}
+  .qa{background:var(--cloud);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+  .qa button{width:100%;text-align:left;background:none;border:0;padding:20px 22px;cursor:pointer;
+    font-weight:700;font-size:1.02rem;display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink)}
+  .qa .plus{color:var(--coral);font-size:1.4rem;transition:transform .25s;flex:none;line-height:1}
+  .qa.open .plus{transform:rotate(45deg)}
+  .qa .a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft)}
+  .qa.open .a{max-height:300px}
+  .qa .a p{padding:0 22px 20px}
+
+  /* ---------- CTA + FOOTER ---------- */
+  #apply{background:linear-gradient(135deg,var(--coral),var(--amber));color:#fff;text-align:center}
+  #apply h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900}
+  #apply p{font-size:1.15rem;margin:16px auto 28px;max-width:560px;opacity:.95}
+  #apply .btn-primary{background:#fff;color:var(--coral)}
+  #apply .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.4)}
+  #apply .contact{margin-top:26px;font-size:.95rem;opacity:.92}
+  #apply .contact b{font-weight:800}
+  footer{background:var(--ink);color:#aeb8d0;padding:40px 0;font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+  footer b{color:#fff}
+  .edit{background:#fff4cc;color:#7a5a00;font-size:.72rem;font-weight:800;border-radius:6px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+
+  /* ---------- MOBILE STICKY BAR ---------- */
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:10px 14px;
+    background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -8px 24px -16px rgba(21,37,82,.5)}
+  .mbar .btn{flex:1;justify-content:center;padding:13px 0;font-size:.98rem}
+  @media(max-width:860px){.mbar{display:flex}body{padding-bottom:74px}}
+
+  /* subsidy toggle + aid strip */
+  .subsidy{display:flex;gap:10px;align-items:flex-start;background:rgba(16,182,163,.08);
+    border:1px solid rgba(16,182,163,.3);border-radius:12px;padding:13px 15px;cursor:pointer;font-weight:600;font-size:.92rem;margin-bottom:14px}
+  .subsidy input{margin-top:3px;width:18px;height:18px;accent-color:var(--teal);flex:none}
+  .subsidy b{color:var(--teal-deep)}
+  .aid-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  .aid{background:var(--cloud);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow-sm)}
+  .aid b{display:block;color:var(--navy);font-size:1.02rem;margin-bottom:5px}
+  .aid span{display:block;color:var(--ink-soft);font-size:.86rem;line-height:1.6}
+  .aid a{display:inline-block;margin-top:10px;font-weight:700;color:var(--teal-deep);font-size:.88rem}
+  .aid a:hover{text-decoration:underline}
+  @media(max-width:860px){.aid-strip{grid-template-columns:1fr}}
+  /* real media row */
+  .media-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+  .media-card{display:flex;gap:14px;align-items:center;background:var(--cloud);border:1px solid var(--line);
+    border-radius:14px;padding:18px;box-shadow:var(--shadow-sm);transition:transform .18s,box-shadow .2s,border-color .2s}
+  .media-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--teal)}
+  .media-card .mi{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-size:1.2rem;
+    background:linear-gradient(135deg,var(--coral),var(--amber));color:#fff;flex:none}
+  .media-card b{font-size:1rem}
+  .media-card small{display:block;color:var(--ink-soft);font-size:.82rem;margin-top:3px;line-height:1.5}
+  .dep-links{margin-top:16px;font-size:.92rem;color:var(--ink-soft)}
+  .dep-links a{color:var(--teal-deep);font-weight:700}
+  .dep-links a:hover{text-decoration:underline}
+  .story-h{margin-top:40px;font-size:1.2rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  @media(max-width:860px){.media-row{grid-template-columns:1fr}}
+
+  /* about / video */
+  #about{background:linear-gradient(180deg,var(--paper),#eef1f9)}
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:30px}
+  .video-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;
+    box-shadow:var(--shadow);background:#000}
+  .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video-cap{margin-top:12px;font-size:.85rem;color:var(--ink-soft);text-align:center}
+  .res-list{list-style:none;padding:0;display:grid;gap:12px}
+  .res-list li{display:flex;gap:13px;align-items:flex-start;background:var(--cloud);border:1px solid var(--line);
+    border-radius:13px;padding:14px 16px;box-shadow:var(--shadow-sm)}
+  .res-list .ri{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:1.1rem;flex:none;
+    background:rgba(16,182,163,.13)}
+  .res-list b{display:block;font-size:.98rem}
+  .res-list span{font-size:.85rem;color:var(--ink-soft);line-height:1.55}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+  /* LINE@ */
+  .line-card{display:flex;gap:24px;align-items:center;background:#fff;border-radius:20px;padding:26px;
+    margin-top:28px;box-shadow:0 16px 40px -22px rgba(21,37,82,.5);text-align:left;flex-wrap:wrap;justify-content:center}
+  .line-qr{width:132px;height:132px;border-radius:14px;flex:none;display:grid;place-items:center;
+    background:#f3f5fb;border:2px dashed #c7d0e4;color:var(--ink-soft);font-size:.72rem;text-align:center;padding:10px;overflow:hidden}
+  .line-qr img{width:100%;height:100%;object-fit:contain;border-radius:12px}
+  .line-info{flex:1;min-width:220px}
+  .line-info .lh{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.25rem;color:var(--ink)}
+  .line-badge{background:#06c755;color:#fff;font-weight:800;border-radius:8px;padding:3px 10px;font-size:.85rem;font-family:"Sora"}
+  .line-info p{color:var(--ink-soft);font-size:.95rem;margin:8px 0 14px}
+  .btn-line{background:#06c755;color:#fff;display:inline-flex;align-items:center;gap:8px;font-weight:800;
+    border-radius:999px;padding:13px 26px;font-size:1rem}
+  .btn-line:hover{background:#05b34c}
+  @media(max-width:520px){.line-card{flex-direction:column;text-align:center}.line-info{text-align:center}.line-info .lh{justify-content:center}}
+
+  :focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <span class="dot en">CS</span>
+      <span>正修科大 進修部<small>四技・二專招生</small></span>
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#persona">你是哪一種人</a>
+      <a href="#about">認識正修</a>
+      <a href="#quiz">選系小幫手</a>
+      <a href="#deps">找科系</a>
+      <a href="#fear">想讀但不敢讀</a>
+      <a href="#roi">划不划算</a>
+      <a href="#faq">常見問題</a>
+      <a class="nav-cta" href="#apply">立即報名</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="開啟選單"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">在高雄，創校一甲子的技職名校</span>
+      <h1>現在開始，<br><span class="hl">永遠不嫌晚。</span></h1>
+      <p class="lead">工作、家庭、夢想，可以一起完成。在正修進修部，先解決「我能不能讀」的擔心，再幫你找到「最適合的那條路」。</p>
+      <div class="ages">
+        <span class="age-chip">不論你 <b>18</b> 歲</span>
+        <span class="age-chip"><b>35</b> 歲</span>
+        <span class="age-chip">還是 <b>60</b> 歲</span>
+        <span class="age-chip">都有屬於你的下一階段</span>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#quiz">30 秒，找出適合我的科系 →</a>
+        <a class="btn btn-ghost" href="#fear">我有點怕跟不上…</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>讀進修部，你買的不是學歷</h3>
+      <p class="muted">而是升遷、轉職、加薪，與當年沒完成的那個夢。</p>
+      <div class="stat-row">
+        <div class="stat"><div class="n en">3</div><div class="l">種上課時段<br>週間・假日・夜間</div></div>
+        <div class="stat"><div class="n en">21</div><div class="l">個四技・二專<br>科系班別</div></div>
+        <div class="stat"><div class="n en">60+</div><div class="l">年技職辦學<br>產業鏈深厚</div></div>
+      </div>
+      <div class="hero-note">為什麼進修部值得讀？因為真正卡住多數人的不是「想不想」，而是年齡、能力、時間、金錢這四種擔心。這個網站就是來一一拆掉它們的。</div>
+    </div>
+  </div>
+</section>
+
+<!-- PERSONA -->
+<section id="persona">
+  <div class="wrap">
+    <span class="eyebrow">先別急著看科系</span>
+    <h2 class="sec-title">你是哪一種人？</h2>
+    <p class="sec-sub">不用學院分類，用「人生階段」分類。點一張卡，看看為你準備了什麼。</p>
+    <div class="persona-grid" id="personaGrid"></div>
+    <div class="persona-detail" id="personaDetail"></div>
+  </div>
+</section>
+
+<!-- ABOUT / VIDEO -->
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">90 秒，認識你的下一所學校</span>
+    <h2 class="sec-title">願夢想啟航，正修與你同行</h2>
+    <p class="sec-sub">115 學年度進修部招生科系簡介。先看影片，再決定要不要把夢想交給這所創校一甲子的技職名校。</p>
+    <div class="about-grid">
+      <div>
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1R7U7X1QDP1I9P99LLVLazwGn7UJWOe1R/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="願夢想啟航 正修與你同行"></iframe>
+        </div>
+        <p class="video-cap">▲ 正修進修部 115 學年度招生科系簡介影片（如未顯示，請確認影片分享權限為「知道連結的任何人」）</p>
+      </div>
+      <ul class="res-list">
+        <li><span class="ri">🏆</span><div><b>創校一甲子的技職名校</b><span>1965 年創校於澄清湖畔，校訓「止於至善」，學生規模居全國私立科大前段。</span></div></li>
+        <li><span class="ri">🤝</span><div><b>產學鏈結深、就業有底氣</b><span>長年獲教育部教學卓越與高教深耕補助，產學合作績效屢獲肯定，校內設有多職類技檢場地。</span></div></li>
+        <li><span class="ri">🧭</span><div><b>把「重新開始」接住的支持系統</b><span>新生銜接課程、導師制、學伴制、課業輔導與數位學習資源，專為離開校園多年的人設計。</span></div></li>
+        <li><span class="ri">💰</span><div><b>讀得起的進修部</b><span>進修學制學分學雜費政府減免 50%（每學期上限 17,500 元），另有獎助學金與就學貸款。</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="quiz-wrap">
+      <span class="eyebrow">30 秒・免註冊</span>
+      <h2>選系小幫手：三題，幫你找方向</h2>
+      <div class="quiz-q" id="quizArea">
+        <!-- steps injected -->
+      </div>
+      <div class="quiz-result" id="quizResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="deps" style="background:var(--cloud)">
+  <div class="wrap">
+    <span class="eyebrow">不問「哪個學院」，問「想做什麼」</span>
+    <h2 class="sec-title">找適合你的科系</h2>
+    <p class="sec-sub">六大職涯群，涵蓋全部 21 個四技系與二專科。點開看看每一條路通往哪裡。</p>
+    <div class="dep-groups" id="depGroups"></div>
+    <p style="margin-top:20px;font-size:.82rem;color:var(--ink-soft)">標籤說明：<span class="tag t4">四技</span> 取得學士學位　<span class="tag t2">二專</span> 取得副學士學位　<span class="tag tw">班別</span> 上課時段</p>
+  </div>
+</section>
+
+<!-- FEAR -->
+<section id="fear">
+  <div class="wrap">
+    <div class="fear-head">
+      <span class="eyebrow">這一區，是給「想讀但不敢讀」的你</span>
+      <h2 class="sec-title">把你的擔心，勾起來。</h2>
+      <p class="sec-sub">想讀書的人很多，敢踏出來的人比較少，差別常常只是「沒人告訴他不用怕」。勾選你的擔心，我們一個一個解決。</p>
+    </div>
+    <div class="fear-check" id="fearCheck"></div>
+    <div id="fearOut"></div>
+  </div>
+</section>
+
+<!-- ROI -->
+<section id="roi" style="background:var(--cloud)">
+  <div class="wrap">
+    <span class="eyebrow">用數字，不用感覺</span>
+    <h2 class="sec-title">讀下去，到底划不划算？</h2>
+    <p class="sec-sub">拉一拉下面的條，看看你的投資大概多久回本。數字會即時更新。</p>
+    <div class="roi-grid">
+      <div class="roi-form">
+        <div class="field">
+          <label>每學期學雜費（元）</label>
+          <div class="row"><input type="range" id="fee" min="20000" max="60000" step="1000" value="35000"><span class="val" id="feeV"></span></div>
+        </div>
+        <div class="field">
+          <label>預計就讀學期數</label>
+          <div class="row"><input type="range" id="terms" min="4" max="8" step="1" value="8"><span class="val" id="termsV"></span></div>
+        </div>
+        <div class="field">
+          <label>畢業後預估月薪增加（元）</label>
+          <div class="row"><input type="range" id="raise" min="1000" max="12000" step="500" value="4000"><span class="val" id="raiseV"></span></div>
+        </div>
+        <label class="subsidy"><input type="checkbox" id="subsidy" checked><span>套用政府補助：進修部每學期學分學雜費減免 <b>50%</b>（上限 17,500 元／學期）</span></label>
+        <div class="disclaimer">政府補助為教育部「拉近公私立學雜費差距」方案：<b>進修學制依當學期實際修課學分金額減免 50%，每學期上限 17,500 元</b>（不含碩專班、營區專班、延修生，且不得與性質相當的其他補助重複請領）。此為協助思考的示意試算、非保證收益；實際金額、薪資與補助資格以校方與政府最新公告為準。</div>
+      </div>
+      <div class="roi-out">
+        <div class="big" id="payback">—</div>
+        <div class="lab">預估回本時間（畢業後）</div>
+        <hr>
+        <div class="line"><span>補助後每學期實付</span><span id="netSem">—</span></div>
+        <div class="line"><span>就學總投入（已扣補助）</span><span id="totalCost">—</span></div>
+        <div class="line"><span>畢業後每年增加收入</span><span id="yearGain">—</span></div>
+        <div class="line"><span>畢業 10 年累積多賺</span><span id="tenYear">—</span></div>
+        <p style="margin-top:18px;font-size:.86rem;color:#9fb0d8">還沒算進去的：升遷機會、轉職空間、考照與公職門檻、人脈，以及「把當年的遺憾補起來」這件事的價值。</p>
+      </div>
+    </div>
+    <div class="aid-strip">
+      <div class="aid"><b>學費減免 50%</b><span>進修學制依當學期實際修課學分減免 50%，每學期上限 17,500 元（教育部方案）。</span><a href="https://osa.csu.edu.tw/p/412-1069-2935.php?Lang=zh-tw" target="_blank" rel="noopener">看政府方案 →</a></div>
+      <div class="aid"><b>圓夢助學金・獎助學金</b><span>校內外獎助學金、圓夢助學金等多元管道，弱勢助學金可與減免併領。</span><a href="https://osa.csu.edu.tw/p/412-1069-423.php?Lang=zh-tw" target="_blank" rel="noopener">看獎助學金 →</a></div>
+      <div class="aid"><b>就學貸款協助</b><span>符合資格可辦理就學貸款，先就學、後分期，減輕當期負擔。</span><a href="https://osa.csu.edu.tw/p/412-1069-562.php?Lang=zh-tw" target="_blank" rel="noopener">看就貸資訊 →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section id="stories">
+  <div class="wrap">
+    <span class="eyebrow">跟我一樣的人，做到了</span>
+    <h2 class="sec-title">學長姐的故事</h2>
+    <p class="sec-sub">最有說服力的不是招生簡章，是「條件跟我差不多的人，後來怎麼了」。先看正修官方影音與各系傑出校友，再聽幾個情境故事。</p>
+    <div class="media-row">
+      <a class="media-card" href="https://www.youtube.com/@chengshiu" target="_blank" rel="noopener">
+        <span class="mi">▶</span><div><b>正修科大官方 YouTube</b><small>校園、活動與畢業生影音，最新動態都在這</small></div></a>
+      <a class="media-card" href="https://www.youtube.com/watch?v=ow3A0GMsSRg" target="_blank" rel="noopener">
+        <span class="mi">🎓</span><div><b>進修部畢業典禮實錄</b><small>看看戴上方帽那一刻的進修部學長姐</small></div></a>
+      <a class="media-card" href="https://night.csu.edu.tw/" target="_blank" rel="noopener">
+        <span class="mi">🏫</span><div><b>進修部官方網站</b><small>課表、各系與招生資訊一次看</small></div></a>
+    </div>
+    <p class="dep-links">各系傑出校友名錄：
+      <a href="https://ee.csu.edu.tw/p/404-1098-9971.php?Lang=zh-tw" target="_blank" rel="noopener">電子工程系</a>、
+      <a href="https://me.csu.edu.tw/" target="_blank" rel="noopener">機械工程系</a>、
+      <a href="https://ecce.csu.edu.tw/" target="_blank" rel="noopener">幼兒保育系</a> 等系網站皆有歷年傑出校友與就業發展資訊。</p>
+    <h3 class="story-h">幾種你可能認得的人生 <span class="edit">情境示意・非特定個人，建議校方換上真實校友訪談影音</span></h3>
+    <div class="story-grid" id="storyGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--cloud)">
+  <div class="wrap">
+    <span class="eyebrow">最多人問的</span>
+    <h2 class="sec-title">常見問題</h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section id="apply">
+  <div class="wrap">
+    <h2>準備好，開始你的下一階段了嗎？</h2>
+    <p>不確定也沒關係。先預約一次免費諮詢，讓我們陪你把路想清楚。</p>
+    <div class="hero-ctas" style="justify-content:center">
+      <a class="btn btn-primary" href="https://visit.csu.edu.tw/" target="_blank" rel="noopener">線上立即報名 →</a>
+      <a class="btn btn-ghost" href="https://night.csu.edu.tw/" target="_blank" rel="noopener">進修部官網・課表查詢</a>
+    </div>
+    <div class="contact">
+      招生專線 <b>07-735-8800</b>　｜　獎助學金與補助 <a href="https://osa.csu.edu.tw/p/412-1069-423.php?Lang=zh-tw" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">查詢專區</a>
+    </div>
+    <div class="line-card">
+      <div class="line-qr" id="lineQR"><img src="data:image/jpeg;base64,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" alt="正修進修部 LINE 官方帳號 QR Code（LINE ID：@csu1111）"></div>
+      <div class="line-info">
+        <div class="lh"><span class="line-badge">LINE</span>用 LINE 直接問，最快得到答案</div>
+        <p>科系怎麼選、學費怎麼算、報名怎麼報——加入正修進修部官方 LINE，真人小編陪你一題一題解決，免出門、免電話。</p>
+        <a class="btn-line" id="lineBtn" href="https://line.me/R/ti/p/%40csu1111" target="_blank" rel="noopener">＋ 加入 LINE 好友（@csu1111）</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>正修科技大學 進修部</b>　四技・二專招生<br>83347 高雄市鳥松區澄清路 840 號｜07-735-8800</div>
+    <div>本頁為招生用設計範本，含情境示意文案；學費補助、獎助學金與招生簡章等正式資訊以<a href="https://www.csu.edu.tw/" target="_blank" rel="noopener" style="color:#fff">正修官網</a>與政府公告為準。</div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mbar">
+  <a class="btn btn-ghost" href="#about">看影片</a>
+  <a class="btn btn-primary" href="#apply">LINE 諮詢・報名</a>
+</div>
+
+<script>
+/* ---------------- NAV ---------------- */
+const burger=document.getElementById('burger'),navlinks=document.getElementById('navlinks');
+burger.addEventListener('click',()=>navlinks.classList.toggle('open'));
+navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+
+/* ---------------- PERSONAS ---------------- */
+const personas=[
+  {ico:'🎓',t:'高中職剛畢業',d:'想拿學士學位、未來有發展',
+   path:['你想要的工作','<em>→</em>','需要的能力','<em>→</em>','推薦科系'],
+   li:['看「未來十年熱門職業」對應哪些系','實作型課程，畢業即接軌產業','邊讀邊累積證照與作品集'],
+   rec:'適合群組：<b>工程與智慧製造</b>、<b>設計與數位創意</b>、<b>商管與金融</b>'},
+  {ico:'📈',t:'專科想升四技',d:'用兩年補上學士學位',
+   path:['專科','<em>→</em>','四技進修部','<em>→</em>','學士學位','<em>→</em>','主管／研究所'],
+   li:['學歷銜接、學分採認規劃','在職也能讀完的修課地圖','為考研究所或升主管鋪路'],
+   rec:'幾乎所有系都收專科升學，依原本科別找對應職涯群最順。'},
+  {ico:'💼',t:'在職想升遷加薪',d:'最大客群，想往上一階走',
+   path:['現在的職位','<em>→</em>','缺的能力／證照','<em>→</em>','下一階主管'],
+   li:['用學歷＋證照打開升遷天花板','課程貼近南部產業實務','人脈與業界師資一起帶'],
+   rec:'適合群組：<b>工程與智慧製造</b>、<b>商管與金融</b>、<b>餐旅與休閒觀光</b>'},
+  {ico:'🔄',t:'想轉職換跑道',d:'培養能變現的第二專長',
+   path:['現在的產業','<em>→</em>','想去的產業','<em>→</em>','要補的技能'],
+   li:['從零開始也排得進的課程設計','跨領域學分與實作專題','轉職前先把作品與證照備好'],
+   rec:'熱門轉入：<b>設計與數位創意</b>、<b>商管與金融</b>、<b>餐旅與休閒觀光</b>'},
+  {ico:'🌱',t:'圓夢完成學歷',d:'當年沒讀完的，現在補回來',
+   path:['重返校園','<em>→</em>','學伴＋導師','<em>→</em>','戴上方帽'],
+   li:['新生銜接課程，先把基礎接回來','導師與學伴制度，不讓你一個人卡關','彈性修業年限，慢慢來也走得到'],
+   rec:'重點不是哪個系，是「有人陪你走完」。先看 <b>想讀但不敢讀</b> 專區。'},
+  {ico:'🌟',t:'50+ 樂齡學習',d:'開啟有品質的第二人生',
+   path:['健康','<em>·</em>','智慧生活','<em>·</em>','興趣','<em>·</em>','人脈'],
+   li:['把興趣讀成專業，把生活過成風格','數位與 AI 工具教學，跟得上時代','和不同世代當同學，視野更寬'],
+   rec:'適合群組：<b>商管與金融</b>、<b>餐旅與休閒觀光</b>、<b>美學與健康照護</b>'},
+];
+const pg=document.getElementById('personaGrid'),pd=document.getElementById('personaDetail');
+personas.forEach((p,i)=>{
+  const el=document.createElement('button');el.className='persona';el.setAttribute('aria-expanded','false');
+  el.innerHTML=`<span class="ico">${p.ico}</span><h3>${p.t}</h3><p>${p.d}</p><span class="go">看為你準備的內容 →</span>`;
+  el.addEventListener('click',()=>{
+    const wasActive=el.classList.contains('active');
+    document.querySelectorAll('.persona').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-expanded','false')});
+    if(wasActive){pd.classList.remove('show');return;}
+    el.classList.add('active');el.setAttribute('aria-expanded','true');
+    pd.innerHTML=`<h4>${p.ico} ${p.t}</h4>
+      <div class="path">${p.path.map(s=>s.startsWith('<em>')?s:`<span>${s}</span>`).join('')}</div>
+      <ul>${p.li.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <p class="rec">${p.rec}</p>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="#quiz" style="padding:11px 20px;font-size:.95rem">用小幫手確認方向 →</a>
+        <a class="btn btn-ghost" href="#deps" style="padding:11px 20px;font-size:.95rem">直接看科系</a>
+      </div>`;
+    pd.classList.add('show');
+    pd.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  pg.appendChild(el);
+});
+
+/* ---------------- QUIZ ---------------- */
+const groupsInfo={
+  eng:{name:'工程與智慧製造群',deps:['電機工程系','電子工程系','機械工程系','機械工程科(二專)','電機工程科(二專)'],line:'動手、技術、把東西做出來，是你的強項。'},
+  build:{name:'營建與空間設計群',deps:['土木與空間資訊系','建築與室內設計系'],line:'你對空間、結構與「把地方變更好」有感覺。'},
+  biz:{name:'商管與金融群',deps:['企業管理系','資訊管理系','金融管理系','企業管理科(二專)'],line:'你想管事、管人、管錢，往決策層走。'},
+  design:{name:'設計與數位創意群',deps:['數位多媒體設計系','電競科技系'],line:'創意、內容、數位體驗，是你想玩的領域。'},
+  hosp:{name:'餐旅與休閒觀光群',deps:['餐飲管理系','觀光遊憩系','休閒與運動管理系','餐飲管理科(二專)','休閒與運動管理科(二專)'],line:'你喜歡人、服務與體驗，擅長把場子帶起來。'},
+  care:{name:'美學與健康照護群',deps:['化妝品與時尚彩妝系(週間班)','幼兒保育系'],line:'你在乎人、在乎美感與照顧的價值。'},
+};
+const questions=[
+  {q:'比起坐辦公室，你更想…',o:[
+    {t:'動手做、解決技術問題',s:{eng:2,build:1}},
+    {t:'帶團隊、管專案與數字',s:{biz:2}},
+    {t:'創作內容、做設計',s:{design:2}},
+    {t:'跟人互動、做服務',s:{hosp:2,care:1}},
+  ]},
+  {q:'你希望畢業後的舞台是…',o:[
+    {t:'工廠、產線、工程現場',s:{eng:2}},
+    {t:'工地、建築、室內空間',s:{build:2}},
+    {t:'公司、金融、管理職',s:{biz:2}},
+    {t:'餐廳、飯店、觀光休閒',s:{hosp:2}},
+  ]},
+  {q:'你最想被別人說你「很會…」',o:[
+    {t:'修好沒人修得好的東西',s:{eng:2}},
+    {t:'把預算和團隊搞定',s:{biz:2}},
+    {t:'做出讓人驚豔的作品',s:{design:2,build:1}},
+    {t:'把人照顧得無微不至',s:{care:2,hosp:1}},
+  ]},
+];
+let qi=0,scores={};
+const qa=document.getElementById('quizArea'),qr=document.getElementById('quizResult');
+function renderQ(){
+  qr.classList.remove('show');
+  const q=questions[qi];
+  qa.innerHTML=`<div class="quiz-step active">
+    <div class="quiz-prog">第 ${qi+1} 題 / 共 ${questions.length} 題</div>
+    <h3>${q.q}</h3>
+    <div class="opt-grid">${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${o.t}</button>`).join('')}</div>
+  </div>`;
+  qa.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+    const o=q.o[+b.dataset.i];
+    for(const k in o.s){scores[k]=(scores[k]||0)+o.s[k];}
+    qi++;
+    if(qi<questions.length){renderQ();}else{showResult();}
+  }));
+}
+function showResult(){
+  const best=Object.entries(scores).sort((a,b)=>b[1]-a[1])[0][0];
+  const g=groupsInfo[best];
+  qa.innerHTML='';
+  qr.innerHTML=`<div class="rcard">
+    <div class="tag">最適合你的方向</div>
+    <h3>${g.name}</h3>
+    <p style="color:var(--ink-soft)">${g.line}</p>
+    <div class="deps">${g.deps.map(d=>`<span>${d}</span>`).join('')}</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+      <a class="btn btn-primary" href="#deps" style="padding:11px 20px;font-size:.95rem">看這個群組的科系 →</a>
+      <a class="btn btn-ghost" href="#apply" style="padding:11px 20px;font-size:.95rem">預約諮詢聊聊</a>
+    </div>
+  </div>
+  <button class="quiz-restart" id="qReset">↺ 重新測一次</button>`;
+  qr.classList.add('show');
+  document.getElementById('qReset').addEventListener('click',()=>{qi=0;scores={};renderQ();});
+}
+renderQ();
+
+/* ---------------- DEPARTMENTS ---------------- */
+const depGroups=[
+  {ico:'⚙️',c:'linear-gradient(135deg,#3b6fd4,#2a4fa0)',name:'工程與智慧製造群',sub:'升工程師、進科技廠、走技術主管',
+   items:[['電機工程系','t4','日'],['電子工程系','t4','日'],['機械工程系','t4','日'],['機械工程科','t2','二專'],['電機工程科','t2','二專']]},
+  {ico:'🏗️',c:'linear-gradient(135deg,#d98232,#b8651a)',name:'營建與空間設計群',sub:'投入營建、室內設計與空間資訊',
+   items:[['土木與空間資訊系','t4','日'],['建築與室內設計系','t4','日']]},
+  {ico:'📊',c:'linear-gradient(135deg,#5b54c9,#3d369e)',name:'商管與金融群',sub:'轉管理職、進金融業、自己創業',
+   items:[['企業管理系','t4','日'],['資訊管理系','t4','日'],['金融管理系','t4','日'],['企業管理科（週間班）','t2','二專'],['企業管理科（假日班）','t2','二專']]},
+  {ico:'🎨',c:'linear-gradient(135deg,#e0588d,#b83a6c)',name:'設計與數位創意群',sub:'做設計、玩電競、進數位內容產業',
+   items:[['數位多媒體設計系','t4','日'],['電競科技系','t4','日']]},
+  {ico:'🍽️',c:'linear-gradient(135deg,#15a98f,#0c8d7e)',name:'餐旅與休閒觀光群',sub:'經營餐旅、觀光與運動休閒服務',
+   items:[['餐飲管理系','t4','日'],['觀光遊憩系','t4','日'],['休閒與運動管理系','t4','日'],['餐飲管理科（週間班）','t2','二專'],['休閒與運動管理科','t2','二專']]},
+  {ico:'💅',c:'linear-gradient(135deg,#c45fb8,#9c3f92)',name:'美學與健康照護群',sub:'走美學彩妝、幼兒教保照護',
+   items:[['化妝品與時尚彩妝系（週間班）','t4','週間'],['幼兒保育系','t4','日']]},
+];
+const dg=document.getElementById('depGroups');
+depGroups.forEach(g=>{
+  const el=document.createElement('div');el.className='dep';
+  el.innerHTML=`<div class="dep-head" role="button" tabindex="0" aria-expanded="false">
+      <span class="gico" style="background:${g.c}">${g.ico}</span>
+      <div><h3>${g.name}</h3><p>${g.sub}</p></div>
+      <span class="chev">▾</span>
+    </div>
+    <div class="dep-body"><ul>${g.items.map(it=>{
+      const tagName=it[1]==='t4'?'四技':'二專';
+      return `<li><span class="tag ${it[1]}">${tagName}</span>${it[0]}<span class="tag tw" style="margin-left:auto">${it[2]}</span></li>`;
+    }).join('')}</ul></div>`;
+  const head=el.querySelector('.dep-head');
+  const toggle=()=>{el.classList.toggle('open');head.setAttribute('aria-expanded',el.classList.contains('open'))};
+  head.addEventListener('click',toggle);
+  head.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
+  dg.appendChild(el);
+});
+
+/* ---------------- FEAR ---------------- */
+const fears=[
+  {k:'math',i:'🧮',t:'數學忘光了',h:'別擔心，多數進修部同學離開校園都好幾年了',
+   p:'學校提供新生銜接課程，把基礎接回來；課業有導師與學伴一起顧，數位學習資源也能反覆看。',pills:['新生銜接課程','課業輔導','學伴制度']},
+  {k:'eng',i:'🔤',t:'英文不好',h:'進修部要的是「用得到」，不是考試分數',
+   p:'基礎課程從頭帶，搭配數位工具輔助學習，重點放在工作與專業真正用得到的部分。',pills:['基礎英文','數位學習資源']},
+  {k:'age',i:'⏳',t:'年紀太大',h:'同學從 20 幾到 60 幾都有，年齡反而是優勢',
+   p:'你的工作經驗，常常是課堂上最值錢的教材。導師制度與彈性修業，讓你照自己的節奏走。',pills:['跨世代同學','導師制度','彈性修業']},
+  {k:'busy',i:'🕒',t:'工作太忙',h:'有週間、假日、夜間班，課表配合你的生活',
+   p:'可彈性選課、延長修業年限，工作、家庭、學業能一起兼顧，不必為了讀書辭掉工作。',pills:['週間／假日／夜間','彈性選課','延長修業']},
+  {k:'money',i:'💰',t:'學費太貴',h:'政府幫你出一半：進修部學分學雜費減免 50%',
+   p:'教育部方案讓進修學制每學期依實際修課學分減免 50%（每學期上限 17,500 元）。另有圓夢助學金、校內外獎助學金與就學貸款可申請，實際資格以校方與政府公告為準，諮詢時會幫你一起算清楚。',pills:['學費減免 50%','圓夢助學金','就學貸款']},
+  {k:'rusty',i:'📚',t:'很久沒念書',h:'重點不是「會不會」，是「有沒有人陪你開始」',
+   p:'銜接課程＋學伴＋導師，把第一個月的卡關都接住。多數人撐過開學前兩個月，就回到節奏了。',pills:['新生銜接','學伴制度','導師關懷']},
+  {k:'ai',i:'🤖',t:'不會用 AI／電腦',h:'正好，來這裡把它學起來',
+   p:'課程會教你把 AI 與數位工具當成「學習助手」，幫你查資料、整理筆記、做專題，學得更快、不被時代甩開。',pills:['數位能力培訓','AI 學習輔助']},
+  {k:'choose',i:'🧭',t:'怕選錯科系',h:'先用上面的選系小幫手抓方向',
+   p:'不確定也沒關係，先預約諮詢，把你的工作經驗、興趣與目標講一講，我們陪你把方向想清楚再決定。',pills:['選系小幫手','免費諮詢']},
+];
+const fc=document.getElementById('fearCheck'),fo=document.getElementById('fearOut');
+const chosen=new Set();
+fears.forEach(f=>{
+  const b=document.createElement('button');b.className='fcheck';b.setAttribute('aria-pressed','false');
+  b.innerHTML=`<span class="fi">${f.i}</span>${f.t}`;
+  b.addEventListener('click',()=>{
+    if(chosen.has(f.k)){chosen.delete(f.k);b.classList.remove('on');b.setAttribute('aria-pressed','false');}
+    else{chosen.add(f.k);b.classList.add('on');b.setAttribute('aria-pressed','true');}
+    renderFear();
+  });
+  fc.appendChild(b);
+});
+function renderFear(){
+  if(chosen.size===0){
+    fo.innerHTML=`<div class="fear-empty">勾選上面任何一個擔心，這裡就會出現專屬於你的解法。<br>你不是不能讀，只是還沒有人告訴你不用怕。</div>`;
+    return;
+  }
+  const out=fears.filter(f=>chosen.has(f.k)).map(f=>`
+    <div class="ans"><h4>${f.i} ${f.h}</h4><p>${f.p}</p>
+      <div>${f.pills.map(p=>`<span class="pill">${p}</span>`).join('')}</div></div>`).join('');
+  fo.innerHTML=`<div class="fear-out">${out}
+    <div style="text-align:center;margin-top:10px">
+      <a class="btn btn-primary" href="#apply">這些我都不怕了，預約諮詢 →</a>
+    </div></div>`;
+}
+renderFear();
+
+/* ---------------- ROI ---------------- */
+const fee=document.getElementById('fee'),terms=document.getElementById('terms'),raise=document.getElementById('raise');
+const fmt=n=>'NT$ '+Math.round(n).toLocaleString('en-US');
+function calcRoi(){
+  const f=+fee.value,t=+terms.value,r=+raise.value;
+  const useSub=document.getElementById('subsidy').checked;
+  const perSem=useSub?Math.max(0,f-Math.min(f*0.5,17500)):f;
+  document.getElementById('feeV').textContent=fmt(f);
+  document.getElementById('termsV').textContent=t+' 學期';
+  document.getElementById('raiseV').textContent=fmt(r);
+  const total=perSem*t;
+  const yearGain=r*12;
+  const months=total/r;
+  document.getElementById('netSem').textContent=fmt(perSem);
+  document.getElementById('totalCost').textContent=fmt(total);
+  document.getElementById('yearGain').textContent=fmt(yearGain);
+  document.getElementById('tenYear').textContent=fmt(yearGain*10-total);
+  const years=months/12;
+  const pb=document.getElementById('payback');
+  if(months<12){pb.textContent=Math.max(1,Math.round(months))+' 個月';pb.classList.add('small');}
+  else{pb.textContent=years.toFixed(1)+' 年';pb.classList.remove('small');}
+}
+[fee,terms,raise].forEach(el=>el.addEventListener('input',calcRoi));
+document.getElementById('subsidy').addEventListener('change',calcRoi);
+calcRoi();
+
+/* ---------------- STORIES ---------------- */
+const stories=[
+  {av:'技',c:'#3b6fd4',n:'電子業技術員・28 歲',r:'技術員 → 工程師',q:'白天上班、晚上上課。畢業那年我升上工程師，薪水跟頭銜一起換了。最難的不是課業，是踏出來那一步。',b:'升遷情境'},
+  {av:'親',c:'#15a98f',n:'兩個孩子的媽・41 歲',r:'門市人員 → 轉職管理',q:'帶兩個小孩還能讀，靠的是假日班和肯陪我的導師。同學年紀都不一樣，反而沒人笑我問笨問題。',b:'轉職・家庭照顧情境'},
+  {av:'夢',c:'#d98232',n:'重返校園的長輩・58 歲',r:'圓一個大學夢',q:'年輕時為了賺錢沒讀成。現在孫子看我戴方帽，比我自己還驕傲。記性是差了點，但有學伴幫我，真的走得完。',b:'高齡圓夢情境'},
+];
+const sg=document.getElementById('storyGrid');
+stories.forEach(s=>{
+  const el=document.createElement('div');el.className='story';
+  el.innerHTML=`<div class="who"><span class="av" style="background:${s.c}">${s.av}</span>
+    <div><b>${s.n}</b><small>${s.r}</small></div></div>
+    <p class="quote">「${s.q}」</p><span class="badge">${s.b}</span>`;
+  sg.appendChild(el);
+});
+
+/* ---------------- FAQ ---------------- */
+const faqs=[
+  ['進修部和日間部的學歷一樣嗎？','畢業取得的學位與證書效力相同。差別主要在上課時間（進修部多為夜間／假日／週間特定時段），更適合在職與需要兼顧家庭的人。'],
+  ['四技和二專差在哪？我該讀哪一個？','四技畢業取得學士學位，通常修業約四年；二專取得副學士學位，修業約兩年。已有專科學歷者多選四技升學；高中職畢業想用較短時間先取得學歷者可考慮二專。建議用上方選系小幫手抓方向，再諮詢確認。'],
+  ['離開學校很久、基礎不好，跟得上嗎？','學校有新生銜接課程、導師與學伴制度、課業輔導與數位學習資源。多數同學都離開校園多年，課程設計就是為「重新開始」的人準備的。'],
+  ['上課時間怎麼安排？工作會衝突嗎？','提供週間班、假日班、夜間班等不同時段，並可彈性選課與延長修業年限，目的就是讓工作、家庭、學業可以兼顧。實際時段依各系班別公告。'],
+  ['學費大概多少？有補助或貸款嗎？','進修部學雜費相對親民，並有就學貸款協助與獎助學金等管道。實際金額、補助資格與比例請以校方與政府最新公告為準，諮詢時可協助試算。'],
+  ['怎麼報名？可以先問問題嗎？','可線上報名，也歡迎先預約免費諮詢。把你的背景、目標講一講，我們會陪你把方向與規劃想清楚再決定。'],
+];
+const fl=document.getElementById('faqList');
+faqs.forEach((f,i)=>{
+  const el=document.createElement('div');el.className='qa';
+  el.innerHTML=`<button aria-expanded="false">${f[0]}<span class="plus">+</span></button><div class="a"><p>${f[1]}</p></div>`;
+  const btn=el.querySelector('button');
+  btn.addEventListener('click',()=>{
+    const open=el.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open);
+  });
+  fl.appendChild(el);
+});
+</script>
+</body>
+</html>
